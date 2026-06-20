@@ -1,0 +1,17 @@
+{
+  "name": "TheMadrasMarketeer",
+  "short_name": "TMM",
+  "description": "Where Businesses Become Scalable Systems",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0B0B",
+  "theme_color": "#0B0B0B",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
